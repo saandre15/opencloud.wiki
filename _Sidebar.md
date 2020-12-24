@@ -1,5 +1,5 @@
 ##  User Documentation
 
-**Recommended Installation[Single Machine Install]**
+**Recommended Installation[Single Machine & On-Premise Install]**
 
-**Professional Installation[Multiple Machine Installation]**
+**Complex Installation[Multiple Machine Installation]**
