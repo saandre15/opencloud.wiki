@@ -1,1 +1,2 @@
-temp
+**General Architecture**
+[Insert Image]
