@@ -11,3 +11,5 @@
 * [7. Account Management Installation](https://github.com/saandre15/opencloud/wiki/Account-Management-Installation)
 
 **SCALE Installation & Configuration [Multiple Machines & Off-Premise]**
+
+** FAQ & Answers **
