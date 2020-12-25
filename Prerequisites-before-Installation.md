@@ -1,2 +1,1 @@
-**General Architecture**
-[Insert Image]
+## General Architecture
