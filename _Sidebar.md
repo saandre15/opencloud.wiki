@@ -12,4 +12,4 @@
 
 **SCALE Installation & Configuration [Multiple Machines & Off-Premise]**
 
-** FAQ & Answers **
+**FAQ & Answers**
