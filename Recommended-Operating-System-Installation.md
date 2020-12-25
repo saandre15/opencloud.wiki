@@ -1,1 +1,19 @@
-temp
+The programs will be running on [TrueNAS CORE OS](https://www.truenas.com/truenas-core/) which is based on FreeBSD. For more information please visit the website to see the requirements of this OS.
+
+## Why TrueNAS CORE?
+
+
+## 1. Flashing to USB
+
+**WINDOWS**
+
+Use [Rufus](https://rufus.ie/) with default settings to flash the ISO onto a USB stick 
+
+**MacOS/Linux/BSD**
+
+Enter into shell/command prompt
+```
+dd if="[ISO_LOCATION]" of="[DEVICE_LOCATION]" status="progress"
+```
+
+## 2. Flash ISO from USB TO USB
