@@ -16,4 +16,5 @@ Enter into shell/command prompt
 dd if="[ISO_LOCATION]" of="[DEVICE_LOCATION]" status="progress"
 ```
 
-## 2. Flash ISO from USB TO USB
+## 2. Flash ISO from USB TO USB/SSD
+TrueNAS CORE should be installed on a small SSD or a high quality USB stick. 
