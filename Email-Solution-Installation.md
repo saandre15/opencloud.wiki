@@ -6,7 +6,7 @@
 * Create a jail and then continue with the steps bellow.
 * [Follow the preparation steps till the download](https://docs.iredmail.org/install.iredmail.on.freebsd.html)
 
-**[Optional]: Backup Strategy**
+**[Optional] Backup Strategy**
 
 * Create a TrueNAS dataset to backup emails.
 * Mount the dataset path to the jail path /mnt/data
