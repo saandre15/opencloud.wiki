@@ -1,4 +1,4 @@
-Login to the web GUI through the IP address of server machine.
+Login to the web GUI through the IP address of server machine. Use the username and password that was just recently entered. 
 
 ## Network Configuration
 
