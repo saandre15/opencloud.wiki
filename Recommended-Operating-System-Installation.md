@@ -19,7 +19,7 @@ diskutil list
 lsblk 
 ```
 
-Enter into shell/command prompt
+Flash ISO into USB
 ```bash
 # Wipes USB drive
 mkfs.ext4 [DEVICE_PATH]
