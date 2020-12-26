@@ -1,3 +1,5 @@
+Login to the web GUI through the IP address of server machine.
+
 ## Network Configuration
 
 ## Storage Configuration
