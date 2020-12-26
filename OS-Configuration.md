@@ -10,4 +10,4 @@ https://www.truenas.com/docs/hub/initial-setup/storage/
 - Make sure there's a between redundancy and storage space. There should be at least a one drive fault tolerance for every 5 drives. 
 - Add SSD's as cache drives in order to speed up read and write time.
 - Drives should be encrypted and keys should be stored in a safe and secure location. 
-- You can setup email alerts when drives fail, so that they can be replaced when they fail through physical means. Software-based automatic replacement is an available when setting up the pools.
+- You can setup email alerts when drives fail, so that they can be replaced through physical means. Software-based automatic replacement is an available when setting up the pools.
