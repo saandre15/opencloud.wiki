@@ -1,6 +1,6 @@
 ## General Architecture
 
 ## Prerequisite Knowledge
-- Basic knowledge on how to use a shell prompt
-- Basic understanding of how computer hardware
+- Basic understanding on how to use a shell prompt
+- Basic understanding of how computer hardware and software interacts
 - Basic understanding of computer networking
