@@ -1,6 +1,7 @@
 The programs will be running on [TrueNAS CORE OS](https://www.truenas.com/truenas-core/) which is based on FreeBSD. For more information please visit the website to see the requirements of this OS.
 
 ## Why TrueNAS CORE?
+TrueNAS has an excellent web GUI to manage storage. TrueNAS CORE also runs FreeBSD jails, which allows for containerization of software. Containerization is necessary in this situation because there a lot of components that could break and thus isolating each one would prevent problems from getting out of hand. 
 
 ## Required Hardwares
 - USB Pen Drive
