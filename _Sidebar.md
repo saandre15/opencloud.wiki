@@ -2,8 +2,8 @@
 
 **Recommended Installation & Configuration [Single Machine & On-Premise]**
 * [0. Prerequisites before installation](https://github.com/saandre15/opencloud/wiki/Prerequisites-before-Installation)
-* [1. OS Configuration](https://github.com/saandre15/opencloud/wiki/OS-Configuration)
-* [2. Operating System Installation](https://github.com/saandre15/opencloud/wiki/Recommended-Operating-System-Installation)
+* [1. Operating System Installation](https://github.com/saandre15/opencloud/wiki/Recommended-Operating-System-Installation)
+* [2. OS Configuration](https://github.com/saandre15/opencloud/wiki/OS-Configuration)
 * [3. Office Suite Installation](https://github.com/saandre15/opencloud/wiki/Office-Suite-Installation)
 * [4. Email Solution Installation](https://github.com/saandre15/opencloud/wiki/Email-Solution-Installation)
 * [5. Ad-blocker Installation](https://github.com/saandre15/opencloud/wiki/Adblocker-Installation)
