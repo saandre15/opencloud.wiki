@@ -34,7 +34,7 @@ dd if="[ISO_PATH]" of="[DEVICE_PATH]" status="progress"
 ```
 
 ## 2. Flash ISO from USB TO USB/SSD
-TrueNAS CORE can be installed on a hard drive, however it should be installed on a small SSD or a high quality USB stick with a minimum capacity of 16GB. Boot into the first USB with the flash ISO. Insert the second USB drive if a second USB drive will be the installation target. Select the second drive for installation and reboot once finished. While rebooting take out the first drive.
+TrueNAS CORE can be installed on a hard drive, however it should be installed on a small SSD or a high quality USB stick with a minimum capacity of 16GB. Boot into the first USB with the flash ISO. Insert the second USB drive if a second USB drive will be the installation target. Insert the admin username and password. Select the second drive for installation and reboot once finished. While rebooting take out the first drive.
 
 ## Detailed Installation
 https://www.youtube.com/watch?v=GjalxUIu4MA
