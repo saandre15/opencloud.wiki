@@ -23,7 +23,7 @@ bash iRedMail-patched.sh
 ```
 
 **Keypoints**
-* Don't use a password that contains any special characters otherwise the password may be misinterpreted which may break the script.
+* Don't use any passwords that contains any special characters otherwise the password may be misinterpreted which may break the script.
 
 Install Roundcube last.
 
