@@ -13,7 +13,12 @@ Use [Rufus](https://rufus.ie/) with default settings to flash the ISO onto a USB
 
 Enter into shell/command prompt
 ```
-dd if="[ISO_LOCATION]" of="[DEVICE_LOCATION]" status="progress"
+# Find attached USB drive
+lsblk
+# Wipes USB drive
+mkfs.ext4 [DEVICE_PATH]
+# Flashes ISO into USB drive
+dd if="[ISO_PATH]" of="[DEVICE_PATH]" status="progress"
 ```
 
 ## 2. Flash ISO from USB TO USB/SSD
