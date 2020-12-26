@@ -11,13 +11,17 @@ Use [Rufus](https://rufus.ie/) with default settings to flash the ISO onto a USB
 
 **MacOS/Linux/BSD**
 
-Enter into shell/command prompt
+Find USB Device
 ```bash
 # Find attached USB drive
 ## MacOS
 diskutil list
 ## Linux / BSD
 lsblk 
+```
+
+Enter into shell/command prompt
+```bash
 # Wipes USB drive
 mkfs.ext4 [DEVICE_PATH]
 # Flashes ISO into USB drive
