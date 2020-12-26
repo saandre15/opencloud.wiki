@@ -13,10 +13,9 @@ Use [Rufus](https://rufus.ie/) with default settings to flash the ISO onto a USB
 
 Find USB Device
 ```bash
-# Find attached USB drive
-## MacOS
+# MacOS
 diskutil list
-## Linux / BSD
+# Linux / BSD
 lsblk 
 ```
 
