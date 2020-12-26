@@ -2,6 +2,11 @@ The programs will be running on [TrueNAS CORE OS](https://www.truenas.com/truena
 
 ## Why TrueNAS CORE?
 
+## Required Hardwares
+- USB Pen Drive
+- A second USB Pen Drive, Small SSD or Hard Drive
+- Machine with at least 8GB of RAM and a fairly modern CPU
+- A single or multiple Hard Drives and or SSDs
 
 ## 1. Flashing to USB
 
@@ -28,4 +33,7 @@ dd if="[ISO_PATH]" of="[DEVICE_PATH]" status="progress"
 ```
 
 ## 2. Flash ISO from USB TO USB/SSD
-TrueNAS CORE should be installed on a small SSD or a high quality USB stick. 
+TrueNAS CORE can be installed on a hard drive, however it should be installed on a small SSD or a high quality USB stick with a minimum capacity of 16GB. Boot into the first USB with the flash ISO. Insert the second USB drive if a second USB drive will be the installation target. Select the second drive for installation and reboot once finished. While rebooting take out the first drive.
+
+## Detailed Installation
+https://www.youtube.com/watch?v=GjalxUIu4MA
