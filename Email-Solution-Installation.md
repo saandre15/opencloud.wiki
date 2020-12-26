@@ -10,7 +10,7 @@
 
 * Create a TrueNAS dataset to backup emails.
 * Mount the dataset path to the jail path /mnt/data
-* Backup dataset to another instance of instance of TrueNAS CORE or any other OS with zfs and openssh-server installed 
+* Backup dataset to another instance of instance of TrueNAS CORE or any other OS with `zfs` and `openssh-server` installed 
 
 ## Installation
 
