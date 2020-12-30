@@ -16,10 +16,7 @@
 
 Run this shell command
 ```bash
-git clone https://github.com/saandre15/iRedMail-patched
-cd iRedMail-patched
-# The installation is mostly the same as the original installation so you can follow the original guide.
-bash iRedMail-patched.sh
+git clone https://github.com/iredmail/iRedMail.git | bash ./iRedMail/iRedMail.sh
 ```
 
 **Keypoints**
